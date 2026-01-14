@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>false</UseWindowsForms>
+    <UseWPF>false</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <Title>Access Database Analyzer</Title>
+    <Description>A comprehensive Windows tool that reads Microsoft Access database files and generates detailed documentation</Description>
+    <Authors>Access Analyzer Team</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Microsoft Office Interop for Access -->
+    <PackageReference Include="Microsoft.Office.Interop.Access" Version="15.0.4795.1000" />
+    <PackageReference Include="Microsoft.Office.Interop.Excel" Version="15.0.4795.1000" />
+    
+    <!-- Word Document Generation -->
+    <PackageReference Include="DocumentFormat.OpenXml" Version="2.20.0" />
+    
+    <!-- Command Line Argument Parsing -->
+    <PackageReference Include="System.CommandLine" Version="2.0.0-beta4.22272.1" />
+    
+    <!-- JSON Support (optional for future features) -->
+    <PackageReference Include="System.Text.Json" Version="8.0.0" />
+  </ItemGroup>
+
+</Project>
