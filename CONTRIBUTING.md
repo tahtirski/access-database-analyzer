@@ -42,6 +42,7 @@ dotnet run -- -db "path/to/test.accdb" -v
 ## Reporting Issues
 
 When reporting bugs, please include:
+
 - Windows version and .NET version (`dotnet --version`)
 - Access database file format (.mdb or .accdb)
 - Complete error message and stack trace (use `-v` flag)
@@ -50,6 +51,7 @@ When reporting bugs, please include:
 ## Feature Requests
 
 Feel free to suggest improvements:
+
 - Database schema visualization
 - PDF export support
 - Performance optimizations
@@ -58,6 +60,7 @@ Feel free to suggest improvements:
 ## Code Review
 
 All contributions will be reviewed for:
+
 - Code quality and style
 - Test coverage
 - Documentation
